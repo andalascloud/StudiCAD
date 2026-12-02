@@ -1,0 +1,6 @@
+{
+  "name": "StudioCAD — Parametric CadQuery 3D Studio",
+  "description": "Parametric 3D CAD workspace powered by Python CadQuery syntax with real-time WebGL preview, STL/STEP/AMF/3MF export, DFM & mass analytics, team version control, and end-to-end encrypted sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

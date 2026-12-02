@@ -1,0 +1,11 @@
+{
+  "rooms": {
+    "verify-room": {
+      "roomId": "verify-room",
+      "envelopes": [],
+      "externalEvents": [],
+      "webhookLogs": [],
+      "updatedAt": "2026-12-02T07:22:32.733Z"
+    }
+  }
+}
